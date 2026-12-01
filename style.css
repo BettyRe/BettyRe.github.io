@@ -531,25 +531,6 @@ section > [data-lang] {
     gap: var(--space-lg);
 }
 
-/* BOTANICAL ILLUSTRATION PLACEHOLDER */
-
-.botanical-placeholder {
-    width: 90px;
-    height: 110px;
-    flex-shrink: 0;
-    border: 1px dashed var(--color-line);
-    border-radius: 6px;
-    display: grid;
-    place-items: center;
-}
-
-.botanical-placeholder::after {
-    content: "SVG";
-    font-size: 0.7rem;
-    letter-spacing: 0.1em;
-    color: var(--color-text-soft);
-}
-
 
 /* PORTFOLIO */
 
@@ -560,6 +541,7 @@ section > [data-lang] {
     box-shadow: none;
     padding: 0;
 }
+
 
 .portfolio-intro {
     max-width: 55ch;
@@ -653,15 +635,79 @@ section > [data-lang] {
 
 
 /* SKILLS */
-#skills h4 {
-    margin-top: var(--space-xl);
+#skills > [data-lang] {
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    padding: 0;
+}
+
+.skills-intro {
+    max-width: 65ch;
+    margin-bottom: var(--space-2xl);
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(2rem, 4vw, 4rem);
+    align-items: start;
+}
+
+.skill-card {
+    min-width: 0;
+    border-top: 1px solid var(--color-line);
+    padding-top: var(--space-lg);
+}
+
+.skill-card--wide {
+    grid-column: 1 / -1;
+}
+
+.skill-number {
+    font-size: var(--font-size-label);
+    letter-spacing: 0.12em;
+    font-weight: 500;
+    color: var(--color-label);
     margin-bottom: var(--space-sm);
     color: var(--color-accent);
 }
 
-#skills ul {
-    margin-top: 0;
+.skill-card h3 {
     margin-bottom: var(--space-lg);
+    overflow-wrap: anywhere;
+}
+
+.skill-groups {
+    display: grid;
+    gap: var(--space-lg);
+}
+
+.skill-card--wide .skill-groups {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(1.25rem, 3vw, 3rem);
+}
+
+.skill-group {
+    min-width: 0;
+}
+
+.skill-group h4 {
+    font-family: var(--font-body);
+    font-size: var(--font-size-body);
+    font-weight: 500;
+    color: var(--color-accent-hover);
+    line-height: 1.4;
+    margin-bottom: var(--space-xs);
+}
+
+.skill-group ul {
+    margin: 0;
+    padding-left: 1.15em;
+    color: var(--color-text-soft);
+    line-height: var(--line-height-body);
+    overflow-wrap: anywhere;
 }
 
 #skills li {
