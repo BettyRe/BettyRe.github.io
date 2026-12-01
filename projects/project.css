@@ -460,43 +460,97 @@ body.case-study,body.credits-page {
 .corporate-design h1 em { color: var(--color-accent-hover); }
 .corporate-design figure { margin: 0; min-width: 0; }
 .corporate-design img { display: block; max-width: 100%; height: auto; }
+
+/* Hero: back link outside the grid, balanced title and artwork */
 .corporate-design .cd-hero {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: clamp(1.5rem, 5vw, 4rem);
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
+    gap: clamp(2rem, 5vw, 4rem);
     align-items: center;
 }
+.corporate-design .cd-hero-copy { min-width: 0; }
+.corporate-design .cd-hero h1 em { display: block; }
+.corporate-design .cd-hero .p-lead { margin-bottom: 0; }
 .corporate-design .cd-hero-art { border-radius: 6px; overflow: hidden; box-shadow: var(--shadow-soft); }
+.corporate-design .cd-hero-art img { width: 100%; }
 .corporate-design .cd-facts { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+/* Logo evolution */
 .corporate-design .cd-process { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(1rem, 2vw, 1.5rem); margin-top: var(--space-xl); }
 .corporate-design .cd-step { display: block; font-size: var(--font-size-label); color: var(--color-label); letter-spacing: .12em; margin-bottom: var(--space-xs); }
-.corporate-design .cd-art { background: #fff; padding: clamp(.8rem, 2vw, 1.5rem); border-radius: 6px; display: grid; place-items: center; min-width: 0; }
+.corporate-design .cd-art {
+    background: transparent;
+    padding: 0;
+    border-radius: 0;
+    display: grid;
+    place-items: center;
+    min-width: 0;
+    box-shadow: none;
+}
 .corporate-design .cd-art img { object-fit: contain; width: 100%; }
 .corporate-design .cd-process .cd-art { aspect-ratio: 1; grid-template: minmax(0, 1fr) / minmax(0, 1fr); }
 .corporate-design .cd-process .cd-art img { height: 100%; min-height: 0; }
 .corporate-design .cd-process figcaption, .corporate-design .cd-other figcaption { padding-top: var(--space-md); }
 .corporate-design .cd-process h3 { font-size: var(--font-size-h4); margin-bottom: var(--space-xs); }
 .corporate-design .cd-process p { font-size: var(--font-size-small); }
+
+/* Identity: shared top alignment, matching visual hierarchy */
+.corporate-design .cd-identity-grid,
+.corporate-design .cd-application-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: clamp(2rem, 4vw, 3.5rem);
+    margin-top: var(--space-xl);
+}
+.corporate-design .cd-identity-grid article,
+.corporate-design .cd-application-grid article { min-width: 0; }
+.corporate-design .cd-identity-grid h3,
+.corporate-design .cd-application-grid h3 { margin-top: 0; }
+.corporate-design .cd-wordmark {
+    min-height: 0;
+    padding: 0;
+    margin-bottom: var(--space-lg);
+}
+.corporate-design .cd-wordmark img { max-width: 32rem; }
 .corporate-design .cd-swatches { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .75rem; }
 .corporate-design .cd-swatches span { display: block; height: 4rem; border-radius: 4px; }
 .corporate-design .cd-swatches small { display: block; margin-top: .4rem; font-size: .75rem; overflow-wrap: anywhere; }
-.corporate-design .cd-note { font-size: var(--font-size-small); margin-bottom: var(--space-lg); }
-.corporate-design .cd-types { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); align-items: center; gap: .75rem; margin-bottom: var(--space-md); }
-.corporate-design .cd-types img { width: 100%; max-height: 3.5rem; object-fit: contain; background: #fff; padding: .35rem; }
-.corporate-design .cd-stack { display: grid; gap: var(--space-md); }
-.corporate-design .cd-application + .cd-application { margin-top: var(--space-2xl); }
-.corporate-design .cd-application > .cd-art img { max-height: 460px; width: auto; }
+.corporate-design .cd-note { font-size: var(--font-size-small); margin-bottom: 0; }
+.corporate-design .cd-type-block { margin-top: var(--space-xl); }
+.corporate-design .cd-types { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); align-items: stretch; gap: .75rem; margin-bottom: var(--space-md); }
+.corporate-design .cd-types img { width: 100%; height: 4rem; object-fit: contain; padding: .65rem; border-radius: 4px; }
+
+/* Applications: two equally weighted panels, each with a common canvas */
+.corporate-design .cd-application-grid { gap: clamp(1.5rem, 3vw, 2.5rem); }
+.corporate-design .cd-application-art {
+    aspect-ratio: 5 / 4;
+    grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+    padding: clamp(.75rem, 2vw, 1.5rem);
+    margin-bottom: var(--space-lg);
+}
+.corporate-design .cd-application-art img { width: 100%; height: 100%; min-height: 0; object-fit: contain; }
+.corporate-design .cd-application-pair { grid-template: repeat(2, minmax(0, 1fr)) / minmax(0, 1fr); gap: var(--space-sm); }
+.corporate-design .cd-application-card p { margin-bottom: 0; }
+
+/* Further logo concepts */
 .corporate-design .cd-other { align-items: start; }
 .corporate-design .cd-other .cd-art { aspect-ratio: 16 / 10; grid-template: minmax(0, 1fr) / minmax(0, 1fr); }
 .corporate-design .cd-other .cd-art img { height: 100%; width: 100%; min-height: 0; max-height: 240px; }
 .corporate-design .site-footer { padding-top: var(--space-xl); }
 @media (max-width: 900px) {
-    .corporate-design .cd-hero { grid-template-columns: 1fr; }
+    .corporate-design .cd-hero,
+    .corporate-design .cd-identity-grid,
+    .corporate-design .cd-application-grid { grid-template-columns: 1fr; }
+    .corporate-design .cd-hero h1 em { display: inline; }
     .corporate-design .cd-process { grid-template-columns: repeat(2,minmax(0,1fr)); }
     .corporate-design .cd-hero-art { max-width: 650px; }
+    .corporate-design .cd-application-art { max-width: 650px; }
 }
 @media (max-width: 480px) {
     .corporate-design .cd-facts { grid-template-columns: 1fr; gap: var(--space-md); }
     .corporate-design .cd-process { grid-template-columns: 1fr; }
     .corporate-design .cd-process .cd-art { max-width: 320px; }
+    .corporate-design .cd-wordmark { min-height: 0; }
+    .corporate-design .cd-types img { height: 3.4rem; padding: .4rem; }
 }
