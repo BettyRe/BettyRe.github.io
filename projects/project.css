@@ -513,13 +513,37 @@ body.case-study,body.credits-page {
     margin-bottom: var(--space-lg);
 }
 .corporate-design .cd-wordmark img { max-width: 32rem; }
-.corporate-design .cd-swatches { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .75rem; }
-.corporate-design .cd-swatches span { display: block; height: 4rem; border-radius: 4px; }
-.corporate-design .cd-swatches small { display: block; margin-top: .4rem; font-size: .75rem; overflow-wrap: anywhere; }
+/* Shared visual height */
+
+.corporate-design .cd-swatches,
+.corporate-design .cd-types {
+    min-height: calc(4rem + .4rem + 1.2rem);
+    margin-bottom: var(--space-md);
+}
+
+/* Colour palette */
+
+.corporate-design .cd-swatches {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: .75rem;
+    align-items: start;
+}
+
+.corporate-design .cd-swatches span {
+    display: block;
+    height: 4rem;
+    border-radius: 4px;
+}
+
+.corporate-design .cd-swatches small {
+    display: block;
+    margin-top: .4rem;
+    font-size: .75rem;
+    line-height: 1.2rem;
+    overflow-wrap: anywhere;
+}
 .corporate-design .cd-note { font-size: var(--font-size-small); margin-bottom: 0; }
-.corporate-design .cd-type-block { margin-top: var(--space-xl); }
-.corporate-design .cd-types { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); align-items: stretch; gap: .75rem; margin-bottom: var(--space-md); }
-.corporate-design .cd-types img { width: 100%; height: 4rem; object-fit: contain; padding: .65rem; border-radius: 4px; }
 
 /* Applications: two equally weighted panels, each with a common canvas */
 .corporate-design .cd-application-grid { gap: clamp(1.5rem, 3vw, 2.5rem); }
@@ -534,10 +558,30 @@ body.case-study,body.credits-page {
 .corporate-design .cd-application-card p { margin-bottom: 0; }
 
 /* Further logo concepts */
-.corporate-design .cd-other { align-items: start; }
-.corporate-design .cd-other .cd-art { aspect-ratio: 16 / 10; grid-template: minmax(0, 1fr) / minmax(0, 1fr); }
-.corporate-design .cd-other .cd-art img { height: 100%; width: 100%; min-height: 0; max-height: 240px; }
+/* Further logo concepts */
+
+.corporate-design .cd-other {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(2rem, 5vw, 5rem);
+    align-items: start;
+}
+
+.corporate-design .cd-other .cd-art {
+    height: clamp(180px, 22vw, 260px);
+    aspect-ratio: auto;
+    grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+}
+
+.corporate-design .cd-other .cd-art img {
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    object-fit: contain;
+}
 .corporate-design .site-footer { padding-top: var(--space-xl); }
+
+
 @media (max-width: 900px) {
     .corporate-design .cd-hero,
     .corporate-design .cd-identity-grid,
@@ -546,11 +590,114 @@ body.case-study,body.credits-page {
     .corporate-design .cd-process { grid-template-columns: repeat(2,minmax(0,1fr)); }
     .corporate-design .cd-hero-art { max-width: 650px; }
     .corporate-design .cd-application-art { max-width: 650px; }
+    .corporate-design .cd-other {grid-template-columns: 1fr; gap: var(--space-2xl);
+    }
 }
 @media (max-width: 480px) {
     .corporate-design .cd-facts { grid-template-columns: 1fr; gap: var(--space-md); }
     .corporate-design .cd-process { grid-template-columns: 1fr; }
     .corporate-design .cd-process .cd-art { max-width: 320px; }
     .corporate-design .cd-wordmark { min-height: 0; }
-    .corporate-design .cd-types img { height: 3.4rem; padding: .4rem; }
 }
+
+
+/* CORPORATE DESIGN – VISUAL IDENTITY */
+
+.corporate-design .cd-identity-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: clamp(2rem, 5vw, 5rem);
+    row-gap: var(--space-xl);
+    align-items: start;
+}
+
+/* Wordmark across the entire width */
+
+.corporate-design .cd-identity-mark {
+    grid-column: 1 / -1;
+    padding-bottom: var(--space-xl);
+    border-bottom: 1px solid var(--color-line);
+}
+
+.corporate-design .cd-mark-layout {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(2rem, 5vw, 5rem);
+    align-items: center;
+}
+
+.corporate-design .cd-wordmark {
+    min-height: 0;
+    padding: 0;
+    margin: 0;
+    background: transparent;
+}
+
+.corporate-design .cd-wordmark img {
+    width: 100%;
+    max-width: 32rem;
+    height: auto;
+}
+
+.corporate-design .cd-mark-copy p {
+    margin-bottom: 0;
+}
+
+/* Colour palette and typography */
+
+.corporate-design .cd-identity-colours,
+.corporate-design .cd-identity-type {
+    min-width: 0;
+}
+
+.corporate-design .cd-types {
+    display: grid;
+    /* Match column widths to the original image aspect ratios. */
+    grid-template-columns: minmax(0, 3.53fr) minmax(0, 7.55fr);
+    grid-template-rows: 4rem;
+    align-items: center;
+    column-gap: var(--space-lg);
+}
+
+.corporate-design .cd-types img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 4rem;
+    object-fit: contain;
+    background: transparent;
+    padding: 0;
+    border-radius: 0;
+}
+
+/* Synchronise headings, visuals and descriptions in both columns.
+   The shared minimum height above also provides a fallback. */
+@supports (grid-template-rows: subgrid) {
+    @media (min-width: 621px) {
+        .corporate-design .cd-identity-colours,
+        .corporate-design .cd-identity-type {
+            display: grid;
+            grid-row: span 3;
+            grid-template-rows: subgrid;
+            row-gap: 0;
+        }
+    }
+}
+
+/* Responsive layout */
+
+@media (max-width: 900px) {
+    .corporate-design .cd-mark-layout {
+        grid-template-columns: 1fr;
+        gap: var(--space-lg);
+    }
+}
+
+@media (max-width: 620px) {
+    .corporate-design .cd-identity-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
