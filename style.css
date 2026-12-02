@@ -444,7 +444,7 @@ section > [data-lang] {
 .case-study h2 span,
 .case-study h2 em {
     display: inline;
-    font-style: italic;
+    font-style: normal;
     color: var(--color-accent-hover);
 }
 
@@ -461,7 +461,7 @@ section > [data-lang] {
     display: block;
     font-family: var(--font-heading);
     font-size: 1.2rem;
-    font-style: italic;
+    /*font-style: italic;*/
     color: var(--color-text-soft);
 }
 
@@ -544,7 +544,7 @@ section > [data-lang] {
 
 
 .portfolio-intro {
-    max-width: 55ch;
+    max-width: 100%;
     font-size: var(--font-size-body);
     line-height: var(--line-height-body);
     margin-bottom: var(--space-2xl);
@@ -613,7 +613,7 @@ section > [data-lang] {
 }
 
 .project-description {
-    max-width: 52ch;
+    max-width: 100%;
     line-height: var(--line-height-body);
     margin-bottom: var(--space-md);
 }
@@ -644,7 +644,7 @@ section > [data-lang] {
 }
 
 .skills-intro {
-    max-width: 65ch;
+    max-width: 100%;
     margin-bottom: var(--space-2xl);
 }
 
@@ -712,6 +712,45 @@ section > [data-lang] {
 
 #skills li {
     margin-bottom: 0.35rem;
+}
+
+/* RESPONSIVE SKILLS */
+
+@media (max-width: 900px) {
+    .skill-card--wide .skill-groups {
+        grid-template-columns: minmax(0, 1fr);
+        gap: var(--space-lg);
+    }
+}
+
+@media (max-width: 720px) {
+    .skills-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: var(--space-xl);
+    }
+
+    .skill-card {
+        padding-top: var(--space-md);
+    }
+
+    .skill-card h3 {
+        margin-bottom: var(--space-md);
+    }
+
+    .skill-groups {
+        gap: var(--space-lg);
+    }
+
+    .skill-card h3,
+    .skill-group h4,
+    .skill-group ul {
+        overflow-wrap: break-word;
+        hyphens: auto;
+    }
+
+    .skills-intro {
+        margin-bottom: var(--space-xl);
+    }
 }
 
 /* CONTACT */

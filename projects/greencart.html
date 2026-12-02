@@ -1,289 +1,361 @@
 <!doctype html>
 <html lang="de">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="GreenCart: Konzeption und Entwicklung eines Webshops für Gartenbedarf mit PHP, MySQL und JavaScript.">
-  <title>GreenCart | Elisabeth Reckel</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Roboto:wght@300;400;500;700&family=Licorice&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../style.css">
-  <link rel="stylesheet" href="project.css">
-  <script src="../main.js" defer></script>
-  <style>[data-lang="en"]{display:none}</style>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description"
+          content="GreenCart: Konzeption und Entwicklung eines Webshops für Gartenbedarf mit PHP, MySQL und JavaScript.">
+    <title>GreenCart | Elisabeth Reckel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Roboto:wght@300;400;500;700&family=Licorice&display=swap"
+          rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="project.css">
+    <script src="../main.js" defer></script>
+    <style>[data-lang="en"] {
+        display: none
+    }</style>
 </head>
 <body class="case-study greencart">
 <a class="p-skip" href="#content">Zum Inhalt / Skip to content</a>
 <header class="p-site-header">
-  <div class="header-inner">
-    <a id="logo" href="../index.html#home">Elisabeth Reckel</a>
-    <nav id="main-nav" aria-label="Main navigation">
-      <div data-lang="de" lang="de"><ul>
-        <li><a href="../index.html#about">Über mich</a></li>
-        <li><a href="../index.html#portfolio" aria-current="page">Portfolio</a></li>
-        <li><a href="../index.html#skills">Skills</a></li>
-        <li><a href="../index.html#contact">Kontakt</a></li>
-      </ul></div>
-      <div data-lang="en" lang="en"><ul>
-        <li><a href="../index.html#about">About me</a></li>
-        <li><a href="../index.html#portfolio" aria-current="page">Portfolio</a></li>
-        <li><a href="../index.html#skills">Skills</a></li>
-        <li><a href="../index.html#contact">Contact</a></li>
-      </ul></div>
-    </nav>
-    <div id="language_switch" role="group" aria-label="Sprache / Language">
-      <button type="button" lang="de" data-language="de" aria-label="Deutsch" aria-pressed="true" onclick="switchLanguage('de')">DE</button>
-      <button type="button" lang="en" data-language="en" aria-label="English" aria-pressed="false" onclick="switchLanguage('en')">EN</button>
+    <div class="header-inner">
+        <a id="logo" href="../index.html#home">Elisabeth Reckel</a>
+        <nav id="main-nav" aria-label="Main navigation">
+            <div data-lang="de" lang="de">
+                <ul>
+                    <li><a href="../index.html#about">Über mich</a></li>
+                    <li><a href="../index.html#portfolio" aria-current="page">Portfolio</a></li>
+                    <li><a href="../index.html#skills">Skills</a></li>
+                    <li><a href="../index.html#contact">Kontakt</a></li>
+                </ul>
+            </div>
+            <div data-lang="en" lang="en">
+                <ul>
+                    <li><a href="../index.html#about">About me</a></li>
+                    <li><a href="../index.html#portfolio" aria-current="page">Portfolio</a></li>
+                    <li><a href="../index.html#skills">Skills</a></li>
+                    <li><a href="../index.html#contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+        <div id="language_switch" role="group" aria-label="Sprache / Language">
+            <button type="button" lang="de" data-language="de" aria-label="Deutsch" aria-pressed="true"
+                    onclick="switchLanguage('de')">DE
+            </button>
+            <button type="button" lang="en" data-language="en" aria-label="English" aria-pressed="false"
+                    onclick="switchLanguage('en')">EN
+            </button>
+        </div>
     </div>
-  </div>
 </header>
 
 <main id="content">
-  <!-- HERO / PROJEKTÜBERSICHT -->
-  <section class="p-section p-introduction" id="overview">
-    <div class="p-container">
-      <div data-lang="de" lang="de"><a class="p-back" href="../index.html#portfolio">← Zurück zu den Projekten</a></div>
-      <div data-lang="en" lang="en"><a class="p-back" href="../index.html#portfolio">← Back to projects</a></div>
-      <div class="p-split gc-hero">
-        <div>
-          <div data-lang="de" lang="de">
-            <p class="p-kicker">STUDIENPROJEKT · 2025 · WEB DEVELOPMENT</p>
-            <h1>Green<em>Cart.</em></h1>
-            <p class="p-subtitle">Vom Konzept zum funktionalen Webshop.</p>
-            <p class="p-lead">Im Modul Internetserver-Programmierung entwickelte ich eine Webanwendung für Gartenbedarf, auf der Händler eigene Shops betreiben und Kunden Produkte verschiedener Anbieter entdecken und bestellen können.</p>
-          </div>
-          <div data-lang="en" lang="en">
-            <p class="p-kicker">UNIVERSITY PROJECT · 2025 · WEB DEVELOPMENT</p>
-            <h1>Green<em>Cart.</em></h1>
-            <p class="p-subtitle">From concept to a functional online shop.</p>
-            <p class="p-lead">As part of my Server-Side Internet Programming course, I developed a web application for gardening supplies where merchants can run their own shops and customers can discover and order products from different sellers.</p>
-          </div>
+    <!-- HERO / PROJEKTÜBERSICHT -->
+    <section class="p-section p-introduction" id="overview">
+        <div class="p-container">
+            <div data-lang="de" lang="de"><a class="p-back" href="../index.html#portfolio">← Zurück zu den Projekten</a>
+            </div>
+            <div data-lang="en" lang="en"><a class="p-back" href="../index.html#portfolio">← Back to projects</a></div>
+            <div class="p-split gc-hero">
+                <div>
+                    <div data-lang="de" lang="de">
+                        <p class="p-kicker">STUDIENPROJEKT · 2025 · WEB DEVELOPMENT</p>
+                        <h1>Green<em>Cart.</em></h1>
+                        <p class="p-subtitle">Vom Konzept zum funktionalen Webshop.</p>
+                        <p class="p-lead">Im Modul Internetserver-Programmierung entwickelte ich eine Webanwendung für
+                            Gartenbedarf, auf der Händler eigene Shops betreiben und Kunden Produkte verschiedener
+                            Anbieter entdecken und bestellen können.</p>
+                    </div>
+                    <div data-lang="en" lang="en">
+                        <p class="p-kicker">UNIVERSITY PROJECT · 2025 · WEB DEVELOPMENT</p>
+                        <h1>Green<em>Cart.</em></h1>
+                        <p class="p-subtitle">From concept to a functional online shop.</p>
+                        <p class="p-lead">As part of my Server-Side Internet Programming course, I developed a web
+                            application for gardening supplies where merchants can run their own shops and customers can
+                            discover and order products from different sellers.</p>
+                    </div>
+                </div>
+                <figure class="p-figure gc-hero-art">
+                    <img src="../img/greencart/cover.webp" alt="GreenCart: Produktübersicht / Product overview"
+                         fetchpriority="high">
+                </figure>
+            </div>
+            <div class="p-facts" aria-label="Projektinformationen / Project facts">
+                <div><span class="p-fact-label">JAHR / YEAR</span><strong>2025</strong></div>
+                <div><span class="p-fact-label">MODUL / COURSE</span><strong>Internetserver-Programmierung</strong>
+                </div>
+                <div><span class="p-fact-label">FOKUS / FOCUS</span><strong>Full-Stack Development · UI/UX · Visual
+                    Identity</strong></div>
+                <div><span class="p-fact-label">TECH STACK</span><strong>PHP · MySQL · JavaScript · Stripe</strong>
+                </div>
+            </div>
         </div>
-        <figure class="p-figure gc-hero-art">
-          <img src="../img/greencart/cover.webp" alt="GreenCart: Produktübersicht / Product overview" fetchpriority="high">
-        </figure>
-      </div>
-      <div class="p-facts" aria-label="Projektinformationen / Project facts">
-        <div><span class="p-fact-label">JAHR / YEAR</span><strong>2025</strong></div>
-        <div><span class="p-fact-label">MODUL / COURSE</span><strong>Internetserver-Programmierung</strong></div>
-        <div><span class="p-fact-label">FOKUS / FOCUS</span><strong>Full-Stack Development · UI/UX · Visual Identity</strong></div>
-        <div><span class="p-fact-label">TECH STACK</span><strong>PHP · MySQL · JavaScript · Stripe</strong></div>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- 01 / KONZEPTION -->
-  <section class="p-section" id="concept">
-    <div class="p-container">
-      <div class="p-narrow">
-        <div data-lang="de" lang="de">
-          <p class="p-kicker">01 / KONZEPTION</p>
-          <h2>Von der Anforderung <em>zur Oberfläche.</em></h2>
-          <p>Die Studienaufgabe war die Planung und Entwicklung einer datenbankgestützten Webanwendung mit unterschiedlichen Nutzergruppen und einem kostenpflichtigen Abonnement. Mein Ansatz war ein übersichtlich gestalteter Webshop, der sowohl den Einkauf als auch die Verwaltung eines eigenen Shops ermöglicht.</p>
-          <p>Vor der Implementierung entstanden 15 User Stories mit Akzeptanzkriterien, ein relationales Datenmodell und fünf Wireframes für zentrale Ansichten der Anwendung.</p>
+    <!-- 01 / KONZEPTION -->
+    <section class="p-section" id="concept">
+        <div class="p-container">
+            <div class="p-narrow">
+                <div data-lang="de" lang="de">
+                    <p class="p-kicker">01 / KONZEPTION</p>
+                    <h2>Von der Anforderung <em>zur Oberfläche.</em></h2>
+                    <p>Die Studienaufgabe war die Planung und Entwicklung einer datenbankgestützten Webanwendung mit
+                        unterschiedlichen Nutzergruppen und einem kostenpflichtigen Abonnement. Mein Ansatz war ein
+                        übersichtlich gestalteter Webshop, der sowohl den Einkauf als auch die Verwaltung eines eigenen
+                        Shops ermöglicht.</p>
+                    <p>Vor der Implementierung entstanden 15 User Stories mit Akzeptanzkriterien, ein relationales
+                        Datenmodell und fünf Wireframes für zentrale Ansichten der Anwendung.</p>
+                </div>
+                <div data-lang="en" lang="en">
+                    <p class="p-kicker">01 / CONCEPT</p>
+                    <h2>From requirements <em>to interface.</em></h2>
+                    <p>The university brief was to design and develop a database-driven web application with different
+                        user groups and a paid subscription. My approach was a minimal online shop that supports both
+                        shopping and managing an independent store.</p>
+                    <p>Before implementation, I created 15 user stories with acceptance criteria, a relational data
+                        model and five wireframes for the application's key screens.</p>
+                </div>
+            </div>
+
+            <!-- Name & visuelle Identität -->
+            <article class="p-split gc-identity">
+                <div>
+                    <div data-lang="de" lang="de">
+                        <h3>Name und visuelle Identität</h3>
+                        <p>
+                            Neben dem funktionalen Konzept entwickelte ich auch
+                            den Namen GreenCart und das dazugehörige Logo.
+                            Die visuelle Gestaltung orientiert sich am Thema
+                            Garten und verbindet dieses mit einer bewusst
+                            schlichten Benutzeroberfläche.
+                            Auch die verwendeten Produktfotografien stammen
+                            von mir.
+                        </p>
+                    </div>
+
+                    <div data-lang="en" lang="en">
+                        <h3>Naming and visual identity</h3>
+                        <p>
+                            In addition to the functional concept, I developed
+                            the name GreenCart and designed its logo.
+                            The visual identity draws on the gardening theme
+                            while maintaining a deliberately simple user
+                            interface. I also took the product photographs
+                            myself.
+                        </p>
+                    </div>
+                </div>
+
+                <figure class="p-figure gc-logo">
+                    <img src="../img/greencart/logo.webp"
+                         alt="GreenCart Logo"
+                         loading="lazy"
+                         decoding="async">
+
+                    <figcaption data-lang="de" lang="de">
+                        Eigenständig entwickeltes Logo
+                    </figcaption>
+
+                    <figcaption data-lang="en" lang="en">
+                        Original logo design
+                    </figcaption>
+                </figure>
+            </article>
+            <div class="p-image-pair gc-wireframes">
+                <figure class="p-figure">
+                    <img src="../img/greencart/wireframe-shop.webp"
+                         alt="Wireframe der Shop-Ansicht / Shop overview wireframe" loading="lazy" decoding="async">
+                    <figcaption data-lang="de" lang="de">Ursprünglicher Wireframe der Shop-Ansicht</figcaption>
+                    <figcaption data-lang="en" lang="en">Original shop overview wireframe</figcaption>
+                </figure>
+                <figure class="p-figure">
+                    <img src="../img/greencart/wireframe-dashboard.webp"
+                         alt="Wireframe des Händler-Dashboards / Merchant dashboard wireframe" loading="lazy"
+                         decoding="async">
+                    <figcaption data-lang="de" lang="de">Ursprünglicher Wireframe des Händler-Dashboards</figcaption>
+                    <figcaption data-lang="en" lang="en">Original merchant dashboard wireframe</figcaption>
+                </figure>
+            </div>
+
+            <!-- Selected User Stories -->
+            <div class="p-feature-grid gc-stories">
+                <article class="p-feature gc-story">
+                    <span class="p-feature-number">USER STORY #04</span>
+                    <div data-lang="de" lang="de">
+                        <h3>Produktverwaltung</h3>
+                        <blockquote>Als Händler möchte ich Produkte anlegen, bearbeiten und löschen können, damit ich
+                            mein Sortiment aktuell halten kann.
+                        </blockquote>
+                        <p class="gc-acceptance"><strong>Akzeptanzkriterium (Beispiel):</strong> Nach dem erfolgreichen
+                            Absenden des Produktformulars wird das Produkt im Shop gespeichert und angezeigt.</p>
+                    </div>
+                    <div data-lang="en" lang="en">
+                        <h3>Product management</h3>
+                        <blockquote>As a merchant, I want to create, edit and delete products so that I can keep my
+                            product range up to date.
+                        </blockquote>
+                        <p class="gc-acceptance"><strong>Example acceptance criterion:</strong> After successfully
+                            submitting the product form, the product is saved and displayed in the shop.</p>
+                    </div>
+                </article>
+                <article class="p-feature gc-story">
+                    <span class="p-feature-number">USER STORY #10</span>
+                    <div data-lang="de" lang="de">
+                        <h3>Warenkorb nutzen</h3>
+                        <blockquote>Als Endnutzer möchte ich Produkte in einen Warenkorb legen können, damit ich diese
+                            gesammelt bestellen kann.
+                        </blockquote>
+                        <p class="gc-acceptance"><strong>Akzeptanzkriterium (Beispiel):</strong> Wenn ein Nutzer auf „In
+                            den Warenkorb“ klickt, wird das ausgewählte Produkt dem Warenkorb hinzugefügt.</p>
+                    </div>
+                    <div data-lang="en" lang="en">
+                        <h3>Shopping cart</h3>
+                        <blockquote>As a customer, I want to add products to a shopping cart so that I can order them
+                            together.
+                        </blockquote>
+                        <p class="gc-acceptance"><strong>Example acceptance criterion:</strong> When a customer clicks
+                            “Add to cart”, the selected product is added to the shopping cart.</p>
+                    </div>
+                </article>
+            </div>
         </div>
-        <div data-lang="en" lang="en">
-          <p class="p-kicker">01 / CONCEPT</p>
-          <h2>From requirements <em>to interface.</em></h2>
-          <p>The university brief was to design and develop a database-driven web application with different user groups and a paid subscription. My approach was a minimal online shop that supports both shopping and managing an independent store.</p>
-          <p>Before implementation, I created 15 user stories with acceptance criteria, a relational data model and five wireframes for the application's key screens.</p>
-        </div>
-      </div>
+    </section>
 
-      <!-- Name & visuelle Identität -->
-      <article class="p-split gc-identity">
-        <div>
-          <div data-lang="de" lang="de">
-            <h3>Name und visuelle Identität</h3>
-            <p>
-              Neben dem funktionalen Konzept entwickelte ich auch
-              den Namen GreenCart und das dazugehörige Logo.
-              Die visuelle Gestaltung orientiert sich am Thema
-              Garten und verbindet dieses mit einer bewusst
-              schlichten Benutzeroberfläche.
-              Auch die verwendeten Produktfotografien stammen
-              von mir.
-            </p>
-          </div>
-
-          <div data-lang="en" lang="en">
-            <h3>Naming and visual identity</h3>
-            <p>
-              In addition to the functional concept, I developed
-              the name GreenCart and designed its logo.
-              The visual identity draws on the gardening theme
-              while maintaining a deliberately simple user
-              interface. I also took the product photographs
-              myself.
-            </p>
-          </div>
-        </div>
-
-        <figure class="p-figure gc-logo">
-          <img src="../img/greencart/logo.webp"
-               alt="GreenCart Logo"
-               loading="lazy"
-               decoding="async">
-
-          <figcaption data-lang="de" lang="de">
-            Eigenständig entwickeltes Logo
-          </figcaption>
-
-          <figcaption data-lang="en" lang="en">
-            Original logo design
-          </figcaption>
-        </figure>
-      </article>
-      <div class="p-image-pair gc-wireframes">
-        <figure class="p-figure">
-          <img src="../img/greencart/wireframe-shop.webp" alt="Wireframe der Shop-Ansicht / Shop overview wireframe" loading="lazy" decoding="async">
-          <figcaption data-lang="de" lang="de">Ursprünglicher Wireframe der Shop-Ansicht</figcaption>
-          <figcaption data-lang="en" lang="en">Original shop overview wireframe</figcaption>
-        </figure>
-        <figure class="p-figure">
-           <img src="../img/greencart/wireframe-dashboard.webp" alt="Wireframe des Händler-Dashboards / Merchant dashboard wireframe" loading="lazy" decoding="async">
-          <figcaption data-lang="de" lang="de">Ursprünglicher Wireframe des Händler-Dashboards</figcaption>
-          <figcaption data-lang="en" lang="en">Original merchant dashboard wireframe</figcaption>
-        </figure>
-      </div>
-
-      <!-- Selected User Stories -->
-      <div class="p-feature-grid gc-stories">
-        <article class="p-feature gc-story">
-          <span class="p-feature-number">USER STORY #04</span>
-          <div data-lang="de" lang="de">
-            <h3>Produktverwaltung</h3>
-            <blockquote>Als Händler möchte ich Produkte anlegen, bearbeiten und löschen können, damit ich mein Sortiment aktuell halten kann.</blockquote>
-            <p class="gc-acceptance"><strong>Akzeptanzkriterium (Beispiel):</strong> Nach dem erfolgreichen Absenden des Produktformulars wird das Produkt im Shop gespeichert und angezeigt.</p>
-          </div>
-          <div data-lang="en" lang="en">
-            <h3>Product management</h3>
-            <blockquote>As a merchant, I want to create, edit and delete products so that I can keep my product range up to date.</blockquote>
-            <p class="gc-acceptance"><strong>Example acceptance criterion:</strong> After successfully submitting the product form, the product is saved and displayed in the shop.</p>
-          </div>
-        </article>
-        <article class="p-feature gc-story">
-          <span class="p-feature-number">USER STORY #10</span>
-          <div data-lang="de" lang="de">
-            <h3>Warenkorb nutzen</h3>
-            <blockquote>Als Endnutzer möchte ich Produkte in einen Warenkorb legen können, damit ich diese gesammelt bestellen kann.</blockquote>
-            <p class="gc-acceptance"><strong>Akzeptanzkriterium (Beispiel):</strong> Wenn ein Nutzer auf „In den Warenkorb“ klickt, wird das ausgewählte Produkt dem Warenkorb hinzugefügt.</p>
-          </div>
-          <div data-lang="en" lang="en">
-            <h3>Shopping cart</h3>
-            <blockquote>As a customer, I want to add products to a shopping cart so that I can order them together.</blockquote>
-            <p class="gc-acceptance"><strong>Example acceptance criterion:</strong> When a customer clicks “Add to cart”, the selected product is added to the shopping cart.</p>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- 02 / FUNKTIONEN -->
-  <section class="p-section p-toned" id="features">
-    <div class="p-container">
-      <div data-lang="de" lang="de">
-        <p class="p-kicker">02 / DIE UMSETZUNG</p>
-        <h2>Zwei Perspektiven. <em>Eine Plattform.</em></h2>
-      </div>
-      <div data-lang="en" lang="en">
-        <p class="p-kicker">02 / IMPLEMENTATION</p>
-        <h2>Two perspectives. <em>One platform.</em></h2>
-      </div>
-
-      <div class="gc-feature-list">
-        <article class="p-split gc-feature">
-          <div>
+    <!-- 02 / FUNKTIONEN -->
+    <section class="p-section p-toned" id="features">
+        <div class="p-container">
             <div data-lang="de" lang="de">
-              <h3>Einkaufen als Kunde oder Gast</h3>
-              <p>Kunden können Produkte entdecken, in den Warenkorb legen und Bestellungen auch ohne Registrierung aufgeben. Die Oberfläche bleibt dabei bewusst schlicht und stellt die Produkte in den Vordergrund. Die Produktbilder habe ich selbst aufgenommen.</p>
+                <p class="p-kicker">02 / DIE UMSETZUNG</p>
+                <h2>Zwei Perspektiven. <em>Eine Plattform.</em></h2>
             </div>
             <div data-lang="en" lang="en">
-              <h3>Shopping as a customer or guest</h3>
-              <p>Customers can browse products, add them to their cart and place orders without registering. The interface is deliberately simple, keeping the focus on the products. I also took the product photographs myself.</p>
+                <p class="p-kicker">02 / IMPLEMENTATION</p>
+                <h2>Two perspectives. <em>One platform.</em></h2>
             </div>
-          </div>
-          <figure class="p-figure">
-             <img src="../img/greencart/cart.webp" alt="GreenCart Warenkorb / Shopping cart" loading="lazy" decoding="async">
-            <figcaption data-lang="de" lang="de">Warenkorb in der fertigen Anwendung</figcaption>
-            <figcaption data-lang="en" lang="en">Shopping cart in the implemented application</figcaption>
-          </figure>
-        </article>
 
-        <article class="p-split gc-feature">
-          <div>
-            <div data-lang="de" lang="de">
-              <h3>Einen eigenen Shop verwalten</h3>
-              <p>Händler können eigene Shops anlegen, Produkte und Kategorien verwalten, Bilder hinterlegen, Lagerbestände pflegen und eingegangene Bestellungen einsehen. Die Händlerfunktionen sind an ein kostenpflichtiges Abonnement gebunden, das über Stripe im Testmodus abgewickelt wird.</p>
-            </div>
-            <div data-lang="en" lang="en">
-              <h3>Managing an independent shop</h3>
-              <p>Merchants can create their own shops, manage products and categories, upload images, maintain stock levels and view incoming orders. Merchant functionality requires a paid subscription, integrated through Stripe in test mode.</p>
-            </div>
-          </div>
-          <figure class="p-figure">
-             <img src="../img/greencart/merchant-dashboard.webp" alt="GreenCart Produktverwaltung im Händlerbereich / Merchant product management" loading="lazy" decoding="async">
-            <figcaption data-lang="de" lang="de">Produktverwaltung im Händlerbereich</figcaption>
-            <figcaption data-lang="en" lang="en">Product management in the merchant area</figcaption>
-          </figure>
-        </article>
-      </div>
-    </div>
-  </section>
+            <div class="gc-feature-list">
+                <article class="p-split gc-feature">
+                    <div>
+                        <div data-lang="de" lang="de">
+                            <h3>Einkaufen als Kunde oder Gast</h3>
+                            <p>Kunden können Produkte entdecken, in den Warenkorb legen und Bestellungen auch ohne
+                                Registrierung aufgeben. Die Oberfläche bleibt dabei bewusst schlicht und stellt die
+                                Produkte in den Vordergrund. Die Produktbilder habe ich selbst aufgenommen.</p>
+                        </div>
+                        <div data-lang="en" lang="en">
+                            <h3>Shopping as a customer or guest</h3>
+                            <p>Customers can browse products, add them to their cart and place orders without
+                                registering. The interface is deliberately simple, keeping the focus on the products. I
+                                also took the product photographs myself.</p>
+                        </div>
+                    </div>
+                    <figure class="p-figure">
+                        <img src="../img/greencart/cart.webp" alt="GreenCart Warenkorb / Shopping cart" loading="lazy"
+                             decoding="async">
+                        <figcaption data-lang="de" lang="de">Warenkorb in der fertigen Anwendung</figcaption>
+                        <figcaption data-lang="en" lang="en">Shopping cart in the implemented application</figcaption>
+                    </figure>
+                </article>
 
-  <!-- 03 / TECHNISCHE UMSETZUNG -->
-  <section class="p-section" id="technology">
-    <div class="p-container">
-      <div class="p-narrow">
-        <div data-lang="de" lang="de">
-          <p class="p-kicker">03 / TECHNISCHE UMSETZUNG</p>
-          <h2>Was hinter der <em>Oberfläche steckt.</em></h2>
-          <p>GreenCart entstand ohne Webframework. Neben der Gestaltung der Benutzeroberfläche gehörten auch die serverseitige Anwendungslogik, die Modellierung der Datenbank und die Integration eines externen Zahlungsdienstes zu meiner Arbeit.</p>
+                <article class="p-split gc-feature">
+                    <div>
+                        <div data-lang="de" lang="de">
+                            <h3>Einen eigenen Shop verwalten</h3>
+                            <p>Händler können eigene Shops anlegen, Produkte und Kategorien verwalten, Bilder
+                                hinterlegen, Lagerbestände pflegen und eingegangene Bestellungen einsehen. Die
+                                Händlerfunktionen sind an ein kostenpflichtiges Abonnement gebunden, das über Stripe im
+                                Testmodus abgewickelt wird.</p>
+                        </div>
+                        <div data-lang="en" lang="en">
+                            <h3>Managing an independent shop</h3>
+                            <p>Merchants can create their own shops, manage products and categories, upload images,
+                                maintain stock levels and view incoming orders. Merchant functionality requires a paid
+                                subscription, integrated through Stripe in test mode.</p>
+                        </div>
+                    </div>
+                    <figure class="p-figure">
+                        <img src="../img/greencart/merchant-dashboard.webp"
+                             alt="GreenCart Produktverwaltung im Händlerbereich / Merchant product management"
+                             loading="lazy" decoding="async">
+                        <figcaption data-lang="de" lang="de">Produktverwaltung im Händlerbereich</figcaption>
+                        <figcaption data-lang="en" lang="en">Product management in the merchant area</figcaption>
+                    </figure>
+                </article>
+            </div>
         </div>
-        <div data-lang="en" lang="en">
-          <p class="p-kicker">03 / TECHNICAL IMPLEMENTATION</p>
-          <h2>Behind the <em>interface.</em></h2>
-          <p>GreenCart was built without a web framework. Alongside designing the interface, my work included server-side application logic, database modelling and the integration of an external payment service.</p>
+    </section>
+
+    <!-- 03 / TECHNISCHE UMSETZUNG -->
+    <section class="p-section" id="technology">
+        <div class="p-container">
+            <div class="p-narrow">
+                <div data-lang="de" lang="de">
+                    <p class="p-kicker">03 / TECHNISCHE UMSETZUNG</p>
+                    <h2>Was hinter der <em>Oberfläche steckt.</em></h2>
+                    <p>GreenCart entstand ohne Webframework. Neben der Gestaltung der Benutzeroberfläche gehörten auch
+                        die serverseitige Anwendungslogik, die Modellierung der Datenbank und die Integration eines
+                        externen Zahlungsdienstes zu meiner Arbeit.</p>
+                </div>
+                <div data-lang="en" lang="en">
+                    <p class="p-kicker">03 / TECHNICAL IMPLEMENTATION</p>
+                    <h2>Behind the <em>interface.</em></h2>
+                    <p>GreenCart was built without a web framework. Alongside designing the interface, my work included
+                        server-side application logic, database modelling and the integration of an external payment
+                        service.</p>
+                </div>
+            </div>
+            <div class="p-feature-grid">
+                <article class="p-feature">
+                    <h3>PHP &amp; MySQL</h3>
+                    <div data-lang="de" lang="de"><p>Eigenentwickeltes PHP-Backend und ein relationales Datenmodell mit
+                        sieben Tabellen für Nutzer, Shops, Produkte, Kategorien, Bestellungen, Bestellpositionen und
+                        Zahlungen.</p></div>
+                    <div data-lang="en" lang="en"><p>Custom PHP backend and a relational data model with seven tables
+                        for users, shops, products, categories, orders, order items and payments.</p></div>
+                </article>
+                <article class="p-feature">
+                    <div data-lang="de" lang="de"><h3>Rollen &amp; Zugriffsrechte</h3>
+                        <p>Unterschiedliche Funktionen für Händler, registrierte Kunden und Gäste sowie eine rollen- und
+                            abonnementsabhängige Freigabe der Händlerfunktionen.</p></div>
+                    <div data-lang="en" lang="en"><h3>Roles &amp; access control</h3>
+                        <p>Distinct functionality for merchants, registered customers and guests, with merchant access
+                            based on user roles and subscription status.</p></div>
+                </article>
+                <article class="p-feature">
+                    <h3>HTML, CSS &amp; JavaScript</h3>
+                    <div data-lang="de" lang="de"><p>Umsetzung der Oberfläche mit CSS Grid und Flexbox sowie Vanilla
+                        JavaScript für modale Dialoge und AJAX-Funktionen.</p></div>
+                    <div data-lang="en" lang="en"><p>Interface built using CSS Grid and Flexbox, with vanilla JavaScript
+                        for modal dialogs and AJAX functionality.</p></div>
+                </article>
+                <article class="p-feature">
+                    <h3>Stripe &amp; Composer</h3>
+                    <div data-lang="de" lang="de"><p>Einbindung der offiziellen Stripe-PHP-Bibliothek über Composer für
+                        das Händlerabonnement. Die Zahlungsintegration wurde mit Testdaten entwickelt.</p></div>
+                    <div data-lang="en" lang="en"><p>Integration of the official Stripe PHP library via Composer for
+                        merchant subscriptions. The payment integration was developed using test data.</p></div>
+                </article>
+            </div>
+            <div class="gc-end">
+                <div data-lang="de" lang="de"><a class="p-link" href="../index.html#portfolio">← Zurück zur
+                    Projektübersicht</a></div>
+                <div data-lang="en" lang="en"><a class="p-link" href="../index.html#portfolio">← Back to projects</a>
+                </div>
+            </div>
         </div>
-      </div>
-      <div class="p-feature-grid">
-        <article class="p-feature">
-          <h3>PHP &amp; MySQL</h3>
-          <div data-lang="de" lang="de"><p>Eigenentwickeltes PHP-Backend und ein relationales Datenmodell mit sieben Tabellen für Nutzer, Shops, Produkte, Kategorien, Bestellungen, Bestellpositionen und Zahlungen.</p></div>
-          <div data-lang="en" lang="en"><p>Custom PHP backend and a relational data model with seven tables for users, shops, products, categories, orders, order items and payments.</p></div>
-        </article>
-        <article class="p-feature">
-          <div data-lang="de" lang="de"><h3>Rollen &amp; Zugriffsrechte</h3><p>Unterschiedliche Funktionen für Händler, registrierte Kunden und Gäste sowie eine rollen- und abonnementsabhängige Freigabe der Händlerfunktionen.</p></div>
-          <div data-lang="en" lang="en"><h3>Roles &amp; access control</h3><p>Distinct functionality for merchants, registered customers and guests, with merchant access based on user roles and subscription status.</p></div>
-        </article>
-        <article class="p-feature">
-          <h3>HTML, CSS &amp; JavaScript</h3>
-          <div data-lang="de" lang="de"><p>Umsetzung der Oberfläche mit CSS Grid und Flexbox sowie Vanilla JavaScript für modale Dialoge und AJAX-Funktionen.</p></div>
-          <div data-lang="en" lang="en"><p>Interface built using CSS Grid and Flexbox, with vanilla JavaScript for modal dialogs and AJAX functionality.</p></div>
-        </article>
-        <article class="p-feature">
-          <h3>Stripe &amp; Composer</h3>
-          <div data-lang="de" lang="de"><p>Einbindung der offiziellen Stripe-PHP-Bibliothek über Composer für das Händlerabonnement. Die Zahlungsintegration wurde mit Testdaten entwickelt.</p></div>
-          <div data-lang="en" lang="en"><p>Integration of the official Stripe PHP library via Composer for merchant subscriptions. The payment integration was developed using test data.</p></div>
-        </article>
-      </div>
-      <div class="gc-end">
-        <div data-lang="de" lang="de"><a class="p-link" href="../index.html#portfolio">← Zurück zur Projektübersicht</a></div>
-        <div data-lang="en" lang="en"><a class="p-link" href="../index.html#portfolio">← Back to projects</a></div>
-      </div>
-    </div>
-  </section>
+    </section>
 </main>
 
 <footer class="site-footer">
-  <div class="footer-inner">
-    <p>&copy; 2026 Elisabeth Reckel</p>
-    <div class="footer-links">
-      <div data-lang="de" lang="de"><a href="../copyright.html">Urheberrecht &amp; Bildnachweise</a></div>
-      <div data-lang="en" lang="en"><a href="../copyright.html">Copyright &amp; Credits</a></div>
+    <div class="footer-inner">
+        <p>&copy; 2026 Elisabeth Reckel</p>
+        <div class="footer-links">
+            <div data-lang="de" lang="de"><a href="../copyright.html">Urheberrecht &amp; Bildnachweise</a></div>
+            <div data-lang="en" lang="en"><a href="../copyright.html">Copyright &amp; Credits</a></div>
+        </div>
     </div>
-  </div>
 </footer>
 </body>
 </html>
