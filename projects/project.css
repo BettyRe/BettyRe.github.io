@@ -718,20 +718,6 @@ body.case-study,body.credits-page {
     height: auto;
 }
 
-/* Bildplatzhalter und Wireframes: keine abgeschnittenen Bildinhalte. */
-.greencart .gc-placeholder {
-    display: grid;
-    place-items: center;
-    aspect-ratio: 16 / 10;
-    padding: 1rem;
-    border: 1px dashed var(--color-line);
-    border-radius: 6px;
-    background: var(--color-surface, #fbf8f1);
-    color: var(--color-text-soft);
-    font-size: .85rem;
-    text-align: center;
-}
-
 .greencart .gc-wireframes img {
     aspect-ratio: 16 / 10;
     object-fit: contain;
@@ -778,6 +764,47 @@ body.case-study,body.credits-page {
 @media (max-width: 900px) {
     .greencart .gc-hero,
     .greencart .gc-feature {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+}
+
+/* GreenCart – Visual identity */
+
+.greencart .gc-identity {
+    grid-template-columns: minmax(0, 1fr) minmax(0, .8fr);
+    align-items: center;
+    gap: clamp(2rem, 5vw, 4rem);
+    margin-block: clamp(2rem, 5vw, 4rem);
+}
+
+.greencart .gc-logo img {
+    display: block;
+    width: 100%;
+    max-width: 280px;
+    height: auto;
+    margin-inline: auto;
+    object-fit: contain;
+    padding: 0;
+    background: transparent;
+    border-radius: 0;
+    box-shadow: none;
+    border: none;
+}
+
+.greencart .gc-logo {
+    background: transparent;
+    box-shadow: none;
+    border: none;
+    text-align: center;
+}
+
+.greencart .gc-logo figcaption {
+    text-align: center;
+}
+
+@media (max-width: 900px) {
+    .greencart .gc-identity {
         grid-template-columns: 1fr;
         gap: 1.5rem;
     }
