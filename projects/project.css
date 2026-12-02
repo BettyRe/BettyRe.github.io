@@ -469,10 +469,6 @@ body.case-study, body.credits-page {
 }
 
 /* CORPORATE DESIGN: project-specific elements */
-.corporate-design h1 em {
-    color: var(--color-accent-hover);
-}
-
 .corporate-design figure {
     margin: 0;
     min-width: 0;
@@ -843,10 +839,6 @@ body.case-study, body.credits-page {
 }
 
 /* GREENCART: */
-.greencart h1 em {
-    color: var(--color-accent-hover);
-}
-
 .greencart .gc-hero {
     gap: clamp(2rem, 5vw, 4rem);
 }

@@ -441,9 +441,10 @@ section > [data-lang] {
 
 .section-heading span,
 .section-heading em,
+.case-study h1 span,
+.case-study h1 em,
 .case-study h2 span,
 .case-study h2 em {
-    display: inline;
     font-style: normal;
     color: var(--color-accent-hover);
 }
