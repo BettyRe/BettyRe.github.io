@@ -659,7 +659,6 @@ body.case-study, body.credits-page {
 }
 
 /* Further logo concepts */
-/* Further logo concepts */
 
 .corporate-design .cd-other {
     display: grid;
@@ -679,6 +678,10 @@ body.case-study, body.credits-page {
     height: 100%;
     min-height: 0;
     object-fit: contain;
+}
+
+.corporate-design .cd-other h3 {
+    min-height: 2lh;
 }
 
 .corporate-design .site-footer {
@@ -712,6 +715,10 @@ body.case-study, body.credits-page {
     .corporate-design .cd-other {
         grid-template-columns: 1fr;
         gap: var(--space-2xl);
+    }
+
+    .corporate-design .cd-other h3 {
+        min-height: 0;
     }
 }
 
@@ -932,6 +939,42 @@ body.case-study, body.credits-page {
     .greencart .gc-identity {
         grid-template-columns: 1fr;
         gap: 1.5rem;
+    }
+}
+
+
+/* SEGELSCHULE MOEWE */
+.segelschule .sm-hero { gap: clamp(2rem, 5vw, 4rem); }
+.segelschule .sm-hero .p-lead { margin-bottom: 0; }
+.segelschule .sm-logos, .segelschule .sm-screens { margin-block: var(--space-xl); }
+.segelschule .sm-logos .sm-logo img {
+    width: 100%; height: clamp(200px, 28vw, 320px); aspect-ratio: auto;
+    object-fit: contain; background: transparent; box-shadow: none; border-radius: 0;
+}
+.segelschule .sm-screens img { aspect-ratio: auto; height: auto; object-fit: contain; background: transparent; }
+.segelschule .sm-metrics {
+    display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: var(--space-lg); margin-block: var(--space-xl);
+}
+.segelschule .sm-metric { border-top: 1px solid var(--color-line); padding-top: var(--space-md); min-width: 0; }
+.segelschule .sm-metric p { margin: 0 0 var(--space-xs); font-size: var(--font-size-small); }
+.segelschule .sm-metric strong { display: block; font-family: var(--font-heading); font-size: clamp(1.7rem, 3vw, 2.7rem); font-weight: 500; color: var(--color-accent-hover); line-height: 1.15; }
+.segelschule .sm-metric small { color: var(--color-text-soft); }
+.segelschule .sm-test-note { font-size: var(--font-size-small); }
+@media (max-width: 900px) {
+    .segelschule .sm-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 380px) {
+    .segelschule .sm-metrics { grid-template-columns: 1fr; }
+}
+/* Drei weitere Logoentwürfe nebeneinander, mobil untereinander. */
+@media (min-width: 901px) {
+    .corporate-design .cd-other { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (min-width: 621px) {
+    .segelschule #technology .p-feature h3 {
+        min-height: 2lh;
     }
 }
 
