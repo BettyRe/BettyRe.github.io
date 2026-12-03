@@ -510,10 +510,6 @@ body.case-study, body.credits-page {
     width: 100%;
 }
 
-.corporate-design .cd-facts {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-}
-
 /* Logo evolution */
 .corporate-design .cd-process {
     display: grid;
@@ -720,12 +716,7 @@ body.case-study, body.credits-page {
 }
 
 @media (max-width: 480px) {
-    .corporate-design .cd-facts {
-        grid-template-columns: 1fr;
-        gap: var(--space-md);
-    }
-
-    .corporate-design .cd-process {
+        .corporate-design .cd-process {
         grid-template-columns: 1fr;
     }
 
