@@ -973,7 +973,7 @@ body.case-study, body.credits-page {
 }
 
 @media (min-width: 621px) {
-    .segelschule #technology .p-feature h3 {
+    .segelschule .p-feature h3 {
         min-height: 2lh;
     }
 }
